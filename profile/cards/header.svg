@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="184" viewBox="0 0 560 184" role="img" aria-labelledby="title desc">
+<title id="title">Kunal Prabhakar</title><desc id="desc">Applied AI systems engineering across evaluation, retrieval and inference.</desc>
+<style>
+@keyframes pulse { 50% { opacity:.65 } }
+.signal { animation:pulse 2.7s ease-in-out 2 }
+@media (prefers-reduced-motion:reduce) { .signal { animation:none } }
+</style>
+<rect x="1" y="1" width="558" height="182" rx="15" fill="#101820" stroke="#54717B"/>
+<g font-family="system-ui,sans-serif" fill="#F5F7FA">
+<path d="M418 29h98v99h-98z M431 42h72v72h-72z M467 29v99m-49-49h98" fill="none" stroke="#54717B"/>
+<circle cx="467" cy="79" r="18" fill="#18242E" stroke="#77E1C0"/>
+<circle class="signal" cx="467" cy="79" r="7" fill="#77E1C0"/>
+<text x="25" y="53" font-size="34" font-weight="700">Kunal Prabhakar</text>
+<text x="25" y="86" font-size="23" fill="#77E1C0">Applied AI systems engineering</text>
+<text x="25" y="121" font-size="21">Evaluation / Retrieval / Inference</text></g>
+</svg>

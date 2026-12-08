@@ -1,96 +1,55 @@
-![Kunal Prabhakar Header](assets/hero.svg)
+# Kunal Prabhakar
 
-<p align="center">
-  <a href="https://kunal3369.github.io/kunal_portfolio">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/prabhakarkunal">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:kunal.prabhakar3082@gmail.com">Email</a>
-</p>
+**Applied AI Engineer | AI Systems & Full-Stack Engineering**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Role-Applied%20AI%20Engineer-blue?style=flat-square" alt="Role" />
-  <img src="https://img.shields.io/badge/Focus-Production%20AI%20Systems-black?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Repositories-36%2B-0055ff?style=flat-square" alt="Repositories" />
-</p>
+I build document-processing, retrieval and AI workflow systems with Python, FastAPI, PostgreSQL and React. My projects cover release checks for extraction, human approval for tool actions and provider integrations in TypeScript.
 
-<p align="center">
-  <strong>Applied AI Engineer building production AI systems that transform real business workflows into intelligent software—from requirements gathering to deployment.</strong>
-</p>
+[LinkedIn](https://www.linkedin.com/in/prabhakarkunal) · [Email](mailto:kunal.prabhakar3082@gmail.com)
 
----
+![Three areas of selected work: evaluation, approval and routing](profile/cards/header.svg)
 
-## 01 / BUILDING
+## Selected work
 
-### AgentForge AI
-**Agent Orchestration Platform** &nbsp;|&nbsp; `IN ACTIVE DEVELOPMENT`
+### ChangeGuard AI
 
-Stateful orchestration for multi-step AI agent workflows with LangGraph, MCP, RAG, human approval gates, persistent execution state, and multi-model execution. Currently focused on reliability, evaluation, and production readiness.
+[Repository](https://github.com/KUNAL3369/changeguard-ai)
 
-`LangGraph` · `MCP` · `FastAPI` · `PostgreSQL`
+An extractor change can break one field while leaving the rest of the invoice intact. ChangeGuard replays fixed synthetic invoices and compares baseline and candidate outputs field by field. The deterministic Python evaluator runs without a database, and the repository includes a pytest suite and GitHub Actions workflow.
 
----
+![Synthetic invoice comparison: a changed due date prompts a release hold](profile/cards/changeguard.svg)
 
-### AIGateway
-**Multi-Provider AI Gateway & Control Plane** &nbsp;|&nbsp; `IN ACTIVE DEVELOPMENT` &nbsp;|&nbsp; [<kbd>GitHub</kbd>](https://github.com/KUNAL3369/AI-Gateway)
+### OpsBridge AI
 
-AI infrastructure for multi-provider routing, failover, circuit breaking, authentication, observability, and deployment. Building an OpenAI-compatible control plane for production LLM applications.
+[Repository](https://github.com/KUNAL3369/opsbridge-ai)
 
-`FastAPI` · `Docker` · `Kubernetes` · `OpenTelemetry`
+An AI recommendation needs evidence and human sign-off before it can trigger an action. The LangGraph workflow retrieves context from pgvector and pauses a draft for human review. A database constraint allows at most one approval per run. Execution is simulated, with idempotency keys and append-only audit records. Operational route authorization is incomplete in the verified MVP.
 
----
+![Synthetic approval workflow: a draft waits for review before any simulated execution](profile/cards/opsbridge.svg)
 
-## 02 / SHIPPED
+### AI-Gateway
 
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **JobHunt AI** | Autonomous job search agent with browser automation, ATS scoring, structured LLM outputs, and tailored application generation. <br><sub>*Submitted to TinyFish $2M Pre-Accelerator Hackathon 2026*</sub> | `React 18` · `TypeScript` · `Redux` · `Groq/LLaMA 3.1` | [Live](https://jobhunt-ai-ochre.vercel.app) · [GitHub](https://github.com/KUNAL3369/Jobhunt-AI) |
-| **AI Research Assistant** | RAG document Q&A with pgvector retrieval and chunk-level citations. | `Next.js` · `OpenAI/Groq` · `pgvector` · `Supabase` | [Live](https://ai-research-assistant-five.vercel.app/) · [GitHub](https://github.com/KUNAL3369/AI-Research-Assistant) |
-| **SkillPath AI** | AI career-gap analyzer with structured LLM analysis and freemium product logic. | `Next.js` · `TypeScript` · `Groq/LLaMA 3.3` · `Tailwind` | [Live](https://skillpath-ai-brown.vercel.app/) · [GitHub](https://github.com/KUNAL3369/skillpath-ai) |
+[Repository](https://github.com/KUNAL3369/AI-Gateway)
 
----
+Provider-specific APIs can force client applications to handle different request formats. The public TypeScript and Fastify gateway offers a shared interface, client SDK and provider adapters. The linked repository contains the earlier public implementation. Subsequent remediation and local verification remain unpublished.
 
-## 03 / STACK
+The diagram illustrates a normalization boundary.
 
-| Category | Technologies |
-| :--- | :--- |
-| **AI** | LangGraph · MCP · RAG · OpenAI · Claude · Gemini |
-| **Backend** | Python · FastAPI · PostgreSQL · REST APIs |
-| **Web** | TypeScript · React · Next.js · Tailwind |
-| **Infrastructure** | Docker · Kubernetes · OpenTelemetry · Supabase |
+![Synthetic architecture diagram: an SDK sends a request to a normalization core that branches to provider adapters](profile/cards/ai-gateway.svg)
 
----
+## Technical capabilities
 
-## 04 / ACTIVITY
+- **Applied AI systems:** structured invoice extraction, knowledge-base retrieval and provider integration across the three flagship projects.
+- **Evaluation and testing:** fixed fixtures, deterministic comparisons, field-level regressions and pytest in ChangeGuard.
+- **Retrieval and workflow design:** LangGraph, pgvector, human review and auditable execution in OpsBridge.
+- **Backend and full-stack engineering:** FastAPI and PostgreSQL for workflow services, React for review interfaces and TypeScript and Fastify for provider integration.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KUNAL3369/KUNAL3369/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KUNAL3369/KUNAL3369/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KUNAL3369/KUNAL3369/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
+## Supporting work
 
-<br>
+- [JobHunt AI](https://github.com/KUNAL3369/Jobhunt-AI) is a React dashboard for comparing résumé fit and preparing application materials.
+- [BookLeaf Publishing](https://github.com/KUNAL3369/BookLeaf-Publishing) is an author support portal with role-scoped tickets and Gemini suggestions for human review.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KUNAL3369&theme=dark&hide_border=true" alt="GitHub Streak" height="150" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KUNAL3369&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="150" />
-</p>
+## Engineering principles
 
----
-
-## 05 / CURRENTLY
-
-→ Finalizing **AgentForge AI**  
-→ Finalizing **AIGateway**  
-→ Exploring autonomous software engineering systems
-
----
-
-## 06 / INTERESTS
-
-Forward-Deployed AI • Agent Platforms • AI Infrastructure • Enterprise Automation • LLM Systems
-
----
-
-<p align="center">
-  <sub><em>Build systems. Test them. Ship them.</em></sub>
-</p>
+- Replay the same fixtures before judging a change.
+- Keep evidence available to reviewers at decision time.
+- Enforce approval and duplicate-action constraints in the backend.

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="241" viewBox="0 0 560 241" role="img" aria-labelledby="title desc">
+<title id="title">Field-level comparison</title><desc id="desc">Invoice total matches. The candidate due date differs from the baseline. Hold release for review.</desc>
+<style>
+@keyframes pulse { 50% { opacity:.65 } }
+.signal { animation:pulse 2.7s ease-in-out 2 }
+@media (prefers-reduced-motion:reduce) { .signal { animation:none } }
+</style>
+<rect x="1" y="1" width="558" height="239" rx="15" fill="#101820" stroke="#54717B"/>
+<g font-family="system-ui,sans-serif" fill="#F5F7FA">
+<text x="25" y="40" font-size="28" font-weight="700">Field-level comparison</text>
+<path d="M25 80h510m-510 43h510m-510 43h510" stroke="#54717B"/>
+<rect x="25" y="125" width="510" height="39" rx="5" fill="#332629"/>
+<g font-size="21"><text x="37" y="70">Invoice field</text><text x="247" y="70">Baseline</text><text x="398" y="70">Candidate</text>
+<text x="37" y="110">Total</text><text x="247" y="110">420.00</text><text x="398" y="110">420.00</text>
+<text x="37" y="152">Due date</text><text x="247" y="152">Jun 09</text><text x="398" y="152" fill="#FF918A">Jun 19</text>
+<circle class="signal" cx="36" cy="193" r="5" fill="#FF918A"/><text x="51" y="200" fill="#FF918A">Hold release · Due date changed</text></g></g>
+<text x="25" y="223" font-family="system-ui,sans-serif" fill="#B7C5D0" font-size="19">Synthetic example &#183; No live requests</text>
+</svg>
